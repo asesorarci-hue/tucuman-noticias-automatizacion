@@ -27,6 +27,8 @@ jobs:
       - name: Correr la selección
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
         run: python -m seleccion --salida salidas
       - name: Guardar la planilla del día en el repositorio
         run: |
