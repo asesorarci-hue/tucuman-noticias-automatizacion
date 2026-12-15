@@ -1,0 +1,42 @@
+name: Selección diaria
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 07:00 hora de Tucumán (UTC-3)
+  workflow_dispatch: {}      # para correrla a mano desde la pestaña Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seleccion-diaria
+  cancel-in-progress: false
+
+jobs:
+  seleccion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q tests
+      - name: Correr la selección
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m seleccion --salida salidas
+      - name: Guardar la planilla del día en el repositorio
+        run: |
+          git config user.name "seleccion-diaria"
+          git config user.email "seleccion-diaria@users.noreply.github.com"
+          git add salidas
+          git diff --cached --quiet || git commit -m "Selección del $(TZ=America/Argentina/Tucuman date +%F)"
+          git push
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seleccion
+          path: salidas/
+          retention-days: 30

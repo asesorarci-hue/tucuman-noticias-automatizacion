@@ -1,0 +1,840 @@
+[
+ {
+  "titulo_trabajo": "Alerta amarilla por tormentas, ráfagas y granizo para casi todo Tucumán; pronóstico de la semana",
+  "seccion": "Clima",
+  "ids": [
+   0,
+   4,
+   34,
+   191,
+   146,
+   150,
+   128,
+   238,
+   145,
+   18,
+   27,
+   47
+  ],
+  "cercania": 10,
+  "impacto": 10,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": true,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Trends Tucumán: 'clima tucuman' y 'tormenta' (1 K+). El sitio solo tiene lo de Monteros de ayer."
+ },
+ {
+  "titulo_trabajo": "Aguinaldo y aumento de diciembre para estatales; la Capital adhiere y paga bono de $200.000",
+  "seccion": "Economía",
+  "ids": [
+   1,
+   42,
+   107,
+   99,
+   309,
+   28
+  ],
+  "cercania": 10,
+  "impacto": 9,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Trends Tucumán: 'aguinaldo'. Unificar Provincia + Capital en una nota de servicio."
+ },
+ {
+  "titulo_trabajo": "Jaldo adelanta la respuesta a la Corte Suprema por el artículo 90 (reelección)",
+  "seccion": "Política",
+  "ids": [
+   60,
+   94,
+   76,
+   9,
+   87,
+   67,
+   21,
+   85
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 10,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Presupuesto 2027 aprobado: Jaldo dice que rige el 1 de enero; qué obras incluye",
+  "seccion": "Política",
+  "ids": [
+   15,
+   88,
+   46,
+   198,
+   129,
+   183
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "La Policía suma 1.173 agentes tras el egreso de la promoción 2026",
+  "seccion": "Policiales",
+  "ids": [
+   62,
+   90,
+   74,
+   82,
+   77,
+   45,
+   170,
+   78
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Escapó de un control de alcoholemia y arrastró a un policía 50 metros sobre el capot",
+  "seccion": "Policiales",
+  "ids": [
+   38,
+   6,
+   270,
+   314,
+   336,
+   338,
+   339
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Hecho del domingo; La Gaceta suma hoy dirección (Próspero Mena al 400)."
+ },
+ {
+  "titulo_trabajo": "Municipio y AETAT definen nuevos recorridos y frecuencias de colectivos",
+  "seccion": "Sociedad",
+  "ids": [
+   14,
+   24,
+   20
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Dos fuentes B (97.1, Nexos). Confirmar con la Municipalidad."
+ },
+ {
+  "titulo_trabajo": "Precio confirmado de las Canastas Navideña y Panadera",
+  "seccion": "Sociedad",
+  "ids": [
+   194
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Fuente única B: chequear con Provincia."
+ },
+ {
+  "titulo_trabajo": "Solo el 15 % de la Capital tiene desagües pluviales; la SAT apunta a la falta de pluviales",
+  "seccion": "Sociedad",
+  "ids": [
+   196,
+   199,
+   103
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Combinable con la nota de la alerta."
+ },
+ {
+  "titulo_trabajo": "El Padilla hizo las primeras seis cirugías de próstata con láser",
+  "seccion": "Salud",
+  "ids": [
+   132,
+   75,
+   123
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Asume Pedro Troglio en Atlético: conferencia de prensa y primeras palabras",
+  "seccion": "Deportes",
+  "ids": [
+   19,
+   51,
+   263,
+   96,
+   64,
+   256
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "El sitio no lo publicó todavía."
+ },
+ {
+  "titulo_trabajo": "Clásico Atlético-San Martín con ambas hinchadas: la Policía garantiza la seguridad",
+  "seccion": "Deportes",
+  "ids": [
+   7,
+   33,
+   37
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Cierre del ciclo lectivo: el acto será el viernes en Simoca",
+  "seccion": "Sociedad",
+  "ids": [
+   8,
+   40
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Cortes de tránsito por obras hoy en San Miguel de Tucumán",
+  "seccion": "Sociedad",
+  "ids": [
+   227,
+   166
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Fuente oficial (Municipalidad). Nota de servicio diaria."
+ },
+ {
+  "titulo_trabajo": "Cuánto cuesta la VTV en Tucumán antes de las vacaciones",
+  "seccion": "Sociedad",
+  "ids": [
+   101
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Fuente única B: chequear tarifas oficiales."
+ },
+ {
+  "titulo_trabajo": "Caso Rougés: el padre denuncia un crimen policial y apunta a la Justicia",
+  "seccion": "Policiales",
+  "ids": [
+   30,
+   44,
+   84
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Ya lo publica un medio nacional (Radio del Plata, B): sale de espera, pero con chequeo."
+ },
+ {
+  "titulo_trabajo": "Solicitan emergencia agropecuaria en los Valles Calchaquíes por heladas y granizo",
+  "seccion": "Municipios",
+  "ids": [
+   72,
+   70
+  ],
+  "cercania": 9,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Frutihorticultura en Tucumán: 'una de las peores campañas'",
+  "seccion": "Economía",
+  "ids": [
+   159
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Fuente única B."
+ },
+ {
+  "titulo_trabajo": "Buscan ampliar la restricción de celulares en las escuelas de Tucumán",
+  "seccion": "Sociedad",
+  "ids": [
+   148
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Fuente única B."
+ },
+ {
+  "titulo_trabajo": "Presupuesto Participativo: los vecinos de la Capital eligen las obras de sus barrios",
+  "seccion": "Municipios",
+  "ids": [
+   130
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Complejo Ledesma abre la temporada de pileta y la colonia de vacaciones",
+  "seccion": "Sociedad",
+  "ids": [
+   193,
+   267
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Comienza la veda de pesca deportiva en los ríos tucumanos",
+  "seccion": "Sociedad",
+  "ids": [
+   79,
+   71,
+   83,
+   29
+  ],
+  "cercania": 9,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Gacetilla con dato nuevo (veda vigente)."
+ },
+ {
+  "titulo_trabajo": "Monteros: ataque con arma blanca, una mujer aprehendida",
+  "seccion": "Policiales",
+  "ids": [
+   11
+  ],
+  "cercania": 9,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Fuente única B (Monterizos): chequear."
+ },
+ {
+  "titulo_trabajo": "Mercado en tu Barrio: ofertas del 14 al 18 de diciembre",
+  "seccion": "Sociedad",
+  "ids": [
+   308
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "La Municipalidad dice haber erradicado el 56,6 % de los basurales",
+  "seccion": "Municipios",
+  "ids": [
+   100
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Casi el 30 % de los electores tucumanos está afiliado a un partido",
+  "seccion": "Política",
+  "ids": [
+   39
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Desbaratan un desarmadero clandestino de motos en Viamonte al 400",
+  "seccion": "Policiales",
+  "ids": [
+   192
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "La hija de Raúl Moyano pidió audiencia con Jaldo por la búsqueda en el Ñuñorco",
+  "seccion": "Sociedad",
+  "ids": [
+   115
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "La Justicia Federal de Tucumán pasa al sistema acusatorio en abril de 2027",
+  "seccion": "Política",
+  "ids": [
+   98,
+   200,
+   186
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Convocan a empresas tucumanas de software a una misión a Alemania",
+  "seccion": "Economía",
+  "ids": [
+   144
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Gacetilla: impacto tope 4."
+ },
+ {
+  "titulo_trabajo": "Calor en Tucumán: el mapa del calor urbano y las escuelas que enfrían",
+  "seccion": "Sociedad",
+  "ids": [
+   235,
+   233,
+   232
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Serie de fin de semana de La Gaceta; nota de contexto."
+ },
+ {
+  "titulo_trabajo": "Neuquén le ganó a Tucumán la sede de la Copa Davis",
+  "seccion": "Deportes",
+  "ids": [
+   10,
+   114,
+   175,
+   174
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Elecciones en Camioneros de Tucumán terminan en la Justicia",
+  "seccion": "Política",
+  "ids": [
+   154
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Secuestran 17 autos por alcoholemia positiva el domingo en la Capital",
+  "seccion": "Policiales",
+  "ids": [
+   328,
+   304
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Avanza el registro provincial de productores porcinos",
+  "seccion": "Economía",
+  "ids": [
+   5
+  ],
+  "cercania": 9,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Gacetilla sin dato fuerte: impacto tope 4."
+ },
+ {
+  "titulo_trabajo": "Funcionarios tucumanos recorrieron Bajo de la Alumbrera",
+  "seccion": "Política",
+  "ids": [
+   2
+  ],
+  "cercania": 8,
+  "impacto": 4,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Karina Milei y Catalán: dudas sobre la candidatura libertaria en Tucumán",
+  "seccion": "Política",
+  "ids": [
+   288,
+   313
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Análisis de medios nacionales (NOVA)."
+ },
+ {
+  "titulo_trabajo": "Liga Tucumana: jugadores de Experimental agredieron a un juez de línea",
+  "seccion": "Deportes",
+  "ids": [
+   137,
+   236
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Vicky Sauze se retira de Las Leonas",
+  "seccion": "Deportes",
+  "ids": [
+   12,
+   239,
+   231,
+   246
+  ],
+  "cercania": 9,
+  "impacto": 1,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Tragedia en La Cocha: un joven murió por un rayo en una cancha",
+  "seccion": "Policiales",
+  "ids": [
+   252,
+   269,
+   89,
+   203
+  ],
+  "cercania": 9,
+  "impacto": 6,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Ya publicada en el sitio: actualizar solo si hay dato nuevo."
+ },
+ {
+  "titulo_trabajo": "Operativos municipales de la semana: dengue, castración, tráiler pediátrico y de salud de la mujer",
+  "seccion": "Sociedad",
+  "ids": [
+   278,
+   274,
+   276,
+   275,
+   277
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Solo en Tucumán Despierta (C): confirmar con la Municipalidad."
+ },
+ {
+  "titulo_trabajo": "Chahla: 'Si estoy en un proyecto que se baja, yo también me bajo'",
+  "seccion": "Política",
+  "ids": [
+   49,
+   65
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Solo en Enterate (C)."
+ },
+ {
+  "titulo_trabajo": "Ya son ocho las denuncias por mala praxis en la clínica del caso Trucco",
+  "seccion": "Policiales",
+  "ids": [
+   111
+  ],
+  "cercania": 2,
+  "impacto": 3,
+  "linea": 5,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Solo en Contexto (C)."
+ },
+ {
+  "titulo_trabajo": "Promulgaron la Ley de Inviolabilidad de la Propiedad Privada: qué cambia en desalojos",
+  "seccion": "Economía",
+  "ids": [
+   139,
+   133,
+   121
+  ],
+  "cercania": 5,
+  "impacto": 6,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Nacional con efecto en inquilinos y propietarios."
+ },
+ {
+  "titulo_trabajo": "Caída mundial de WhatsApp, Instagram y Facebook",
+  "seccion": "Sociedad",
+  "ids": [
+   147
+  ],
+  "cercania": 3,
+  "impacto": 7,
+  "linea": 5,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Trends Tucumán: 'instagram'."
+ },
+ {
+  "titulo_trabajo": "Dólar blue hoy y riesgo país arriba de 950 puntos",
+  "seccion": "Economía",
+  "ids": [
+   13
+  ],
+  "cercania": 5,
+  "impacto": 6,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Trends Argentina: 'dólar blue hoy' (2 K+). Nota de servicio."
+ },
+ {
+  "titulo_trabajo": "Semana clave: dato de inflación, posible recesión técnica y desembolso del FMI",
+  "seccion": "Economía",
+  "ids": [
+   176
+  ],
+  "cercania": 5,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "El sitio ya tiene la previa de inflación de consultoras."
+ }
+]
