@@ -71,7 +71,7 @@ Municipios alto (7 a 10) · curiosidades y farándula nacional bajo (2 a 5).
 
 Marcas:
 - gacetilla_sin_dato: comunicado oficial sin dato nuevo (un acto, una recorrida, una reunión).
-- alerta_vigente: alerta del SMN, corte de servicios o emergencia que rige hoy.
+- alerta_vigente: solo una alerta meteorológica del SMN, un corte imprevisto de luz, agua o gas, o una emergencia en curso (incendio, inundación, evacuación) que rige hoy. NO son alertas: fechas de cobro, cortes de tránsito programados por obras, vencimientos, anuncios ni pronósticos sin alerta.
 - ya_publicada: el sitio ya tiene el tema en su portada (te paso los títulos). dato_nuevo: si ya \
 está publicada pero hoy hay un dato nuevo que justifica actualizarla.
 - en_tendencia: el tema coincide con una búsqueda en aumento de Google Trends en Tucumán.
@@ -190,19 +190,21 @@ def armar_ranking(temas: list[dict], notas: list[dict], ahora: datetime | None =
 
 def decidir(filas: list[dict]) -> list[dict]:
     def clave(f):
-        grupo = 0 if f["alerta"] else 1 if (f["local"] and not f["publicada"] and not f["solo_c"]) \
+        grupo = 0 if (f["alerta"] and not f["solo_c"]) else 1 if (f["local"] and not f["publicada"] and not f["solo_c"]) \
             else 2 if not (f["publicada"] or f["solo_c"]) else 3
         return (grupo, -f["IRT"])
     filas.sort(key=clave)
     cupo = config.CUPO
     for n, f in enumerate(filas, 1):
         f["n"] = n
-        if f["alerta"]:
+        # El filtro de fuentes va primero: una alerta que solo publicó un medio
+        # de nivel C espera a que la confirme un medio A o B.
+        if f["solo_c"]:
+            d = "En espera: solo fuente de baja confiabilidad"
+        elif f["alerta"]:
             d = "Borrador ya (regla de alerta)"
         elif f["publicada"]:
             d = "Ya publicada: actualizar si hay dato nuevo"
-        elif f["solo_c"]:
-            d = "En espera: solo fuente de baja confiabilidad"
         elif f["IRT"] < config.PISO:
             d = "Debajo del piso: descartar"
         elif cupo <= 0:
