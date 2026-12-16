@@ -190,19 +190,21 @@ def armar_ranking(temas: list[dict], notas: list[dict], ahora: datetime | None =
 
 def decidir(filas: list[dict]) -> list[dict]:
     def clave(f):
-        grupo = 0 if f["alerta"] else 1 if (f["local"] and not f["publicada"] and not f["solo_c"]) \
+        grupo = 0 if (f["alerta"] and not f["solo_c"]) else 1 if (f["local"] and not f["publicada"] and not f["solo_c"]) \
             else 2 if not (f["publicada"] or f["solo_c"]) else 3
         return (grupo, -f["IRT"])
     filas.sort(key=clave)
     cupo = config.CUPO
     for n, f in enumerate(filas, 1):
         f["n"] = n
-        if f["alerta"]:
+        # El filtro de fuentes va primero: una alerta que solo publicó un medio
+        # de nivel C espera a que la confirme un medio A o B.
+        if f["solo_c"]:
+            d = "En espera: solo fuente de baja confiabilidad"
+        elif f["alerta"]:
             d = "Borrador ya (regla de alerta)"
         elif f["publicada"]:
             d = "Ya publicada: actualizar si hay dato nuevo"
-        elif f["solo_c"]:
-            d = "En espera: solo fuente de baja confiabilidad"
         elif f["IRT"] < config.PISO:
             d = "Debajo del piso: descartar"
         elif cupo <= 0:
