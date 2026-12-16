@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -14,6 +15,7 @@ def main() -> None:
     p.add_argument("--salida", default="salidas", help="carpeta de salida")
     p.add_argument("--datos", help="usar candidatas ya recolectadas (json) en vez de bajarlas")
     p.add_argument("--temas", help="usar temas ya agrupados (json) en vez de llamar a Claude")
+    p.add_argument("--sin-planilla", action="store_true", help="no escribir en la planilla de Google")
     a = p.parse_args()
 
     ahora = datetime.now(timezone.utc)
@@ -32,6 +34,12 @@ def main() -> None:
     archivos = salida.escribir(filas, carpeta, fecha)
     borradores = sum(f["decision"].startswith("Borrador") for f in filas)
     print(f"Temas: {len(filas)}. A borrador: {borradores}. Archivos: {', '.join(str(x) for x in archivos.values())}")
+
+    if os.environ.get("GOOGLE_SHEET_ID") and not a.sin_planilla:
+        from . import planilla_google
+        print(f"Planilla de Google: {planilla_google.publicar(filas, fecha)}")
+    else:
+        print("Planilla de Google: no configurada (falta GOOGLE_SHEET_ID), solo archivos.")
 
 
 if __name__ == "__main__":

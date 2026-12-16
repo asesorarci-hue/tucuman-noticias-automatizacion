@@ -60,3 +60,19 @@ def test_parsear_trends():
     </item></channel></rss>"""
     [t] = recolectar.parsear_trends(xml)
     assert t == {"termino": "aguinaldo", "volumen": "200+", "noticias": ["Cobran el aguinaldo"]}
+
+
+def test_pedidos_planilla_google():
+    from seleccion import planilla_google as pg
+    f = _ranking()
+    reqs = pg.pedidos(123, f, {f[1]["tema"]: "Tomar"})
+    filas = reqs[0]["updateCells"]["rows"]
+    assert len(filas) == len(f) + 1
+    assert [c["userEnteredValue"]["stringValue"] for c in filas[0]["values"]] == pg.COLUMNAS
+    fila2 = filas[2]["values"]
+    assert fila2[pg.COL_EDITOR]["userEnteredValue"]["stringValue"] == "Tomar"  # se conserva la marca
+    assert fila2[6]["userEnteredFormat"]["textFormat"]["link"]["uri"] == f[1]["link"]
+    formula = filas[1]["values"][1]["userEnteredValue"]["formulaValue"]
+    assert "," not in formula and "." not in formula  # sirve en planillas en español
+    validacion = next(r for r in reqs if "setDataValidation" in r)["setDataValidation"]
+    assert validacion["range"]["startColumnIndex"] == pg.COL_EDITOR
