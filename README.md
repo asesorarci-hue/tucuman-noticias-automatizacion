@@ -1,6 +1,6 @@
 # Tucumán Noticias: automatización
 
-Herramientas para la redacción de Tucumán Noticias. Hoy incluye la **selección diaria**: junta las noticias de las últimas 24 horas, las agrupa por tema, las puntúa con el Índice de Relevancia Tucumán (IRT) y deja una planilla con hasta 50 temas para que los editores decidan qué redactar. Más adelante se suman la carga de borradores en WordPress y las piezas para redes.
+Herramientas para la redacción de Tucumán Noticias. Incluye la **selección diaria** y la **redacción de borradores**. La selección junta las noticias de las últimas 24 horas, las agrupa por tema, las puntúa con el Índice de Relevancia Tucumán (IRT) y deja una planilla con hasta 50 temas para que los editores decidan qué redactar. Más adelante se suman las piezas para redes.
 
 ## Cómo funciona la selección
 
@@ -43,13 +43,35 @@ Sin esos secretos la selección corre igual y deja solo los archivos en `salidas
 
 El workflow `.github/workflows/seleccion-diaria.yml` corre todos los días a las 7:00 (hora de Tucumán) en los servidores de GitHub. También se puede correr a mano desde la pestaña **Actions**, con **Run workflow**. Necesita el secreto `ANTHROPIC_API_KEY` en Settings → Secrets and variables → Actions.
 
+## Redacción de borradores
+
+El workflow `.github/workflows/redaccion-borradores.yml` corre cada hora, de 8:15 a 20:15 (hora de Tucumán). Toma los temas que los editores marcaron **Tomar** en la pestaña del día y, para cada uno que todavía no se redactó:
+
+1. Claude busca y lee las notas originales en la web (no usa a Enterate Noticias, Tucumán Despierta ni Contexto) y redacta la nota con la guía de estilo del sitio: título, bajada, cuerpo, sección, fuentes citadas en el texto, avisos para el editor y foto sugerida. Si no encuentra una fuente confiable, no la redacta y lo avisa.
+2. Guarda la nota en `salidas/AAAA-MM-DD/borradores/`.
+3. Si WordPress está conectado, la carga como **borrador** (la publica un editor).
+4. Agrega un renglón en la pestaña **Borradores** de la planilla con el texto, las fuentes, los avisos y el link al borrador.
+
+Hasta 15 notas por corrida (`redaccion/config.py`); lo que quede sale en la corrida siguiente. Un tema ya redactado no se vuelve a redactar. Se puede correr a mano desde **Actions → Redacción de borradores → Run workflow**, con una fecha opcional.
+
+### Conectar WordPress
+
+Las notas del sitio son un tipo propio de Pods (`noticia`) y hoy no están expuestas en la API, y Wordfence bloquea las contraseñas de aplicación. Un administrador tiene que:
+
+1. En *Wordfence → Login Security → Settings*, destildar "Disable WordPress application passwords".
+2. En *Pods Admin → Edit Pods → noticia → Advanced Options*, activar **Enable REST API**, y habilitar en REST los campos de sección y bajada.
+3. En el perfil del usuario de WordPress de la automatización, crear una contraseña de aplicación y cargar en el repositorio los secretos `WP_USER` y `WP_APP_PASSWORD`.
+
+Después hay que completar en `redaccion/config.py` el nombre de los campos de Pods (`WP_CAMPO_SECCION`, `WP_CAMPO_BAJADA`) y los ids de las secciones (`WP_SECCIONES`). Sin WordPress conectado, los textos quedan igual en la planilla. Cuando se conecta, la corrida siguiente sube los textos del día que faltaban.
+
 ## Correr localmente
 
 ```bash
 pip install -r requirements.txt
 export ANTHROPIC_API_KEY=...        # o: ant auth login
 python -m seleccion                 # deja todo en salidas/
-python -m pytest -q tests           # pruebas de las reglas
+python -m pytest -q tests           # pruebas
+python -m redaccion --sin-planilla --tema "texto exacto del tema"   # redactar un tema de hoy
 ```
 
 Para probar sin red ni Claude, con los datos del 14/12/2026:
