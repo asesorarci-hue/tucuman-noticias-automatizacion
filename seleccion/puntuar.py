@@ -71,7 +71,7 @@ Municipios alto (7 a 10) · curiosidades y farándula nacional bajo (2 a 5).
 
 Marcas:
 - gacetilla_sin_dato: comunicado oficial sin dato nuevo (un acto, una recorrida, una reunión).
-- alerta_vigente: alerta del SMN, corte de servicios o emergencia que rige hoy.
+- alerta_vigente: solo una alerta meteorológica del SMN, un corte imprevisto de luz, agua o gas, o una emergencia en curso (incendio, inundación, evacuación) que rige hoy. NO son alertas: fechas de cobro, cortes de tránsito programados por obras, vencimientos, anuncios ni pronósticos sin alerta.
 - ya_publicada: el sitio ya tiene el tema en su portada (te paso los títulos). dato_nuevo: si ya \
 está publicada pero hoy hay un dato nuevo que justifica actualizarla.
 - en_tendencia: el tema coincide con una búsqueda en aumento de Google Trends en Tucumán.
