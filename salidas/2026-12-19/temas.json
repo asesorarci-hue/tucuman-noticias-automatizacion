@@ -1,0 +1,1146 @@
+[
+ {
+  "titulo_trabajo": "Tras el temporal del viernes, Tucumán sigue bajo alerta amarilla por tormentas este sábado",
+  "seccion": "Clima",
+  "ids": [
+   11,
+   82,
+   153,
+   183,
+   198,
+   210,
+   213,
+   217,
+   220,
+   225,
+   245,
+   277,
+   323,
+   324,
+   333,
+   341,
+   350,
+   362,
+   375,
+   377,
+   171,
+   178,
+   43,
+   95,
+   138,
+   149,
+   150,
+   168,
+   170,
+   172,
+   194,
+   157,
+   163,
+   176,
+   188,
+   189,
+   190,
+   192,
+   219,
+   249,
+   258,
+   302
+  ],
+  "cercania": 10,
+  "impacto": 10,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": true,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Confirmar con el SMN el nivel de alerta y el horario de hoy. Sumar el balance del Comité de Emergencia: 44 mm, ráfagas de más de 50 km/h, granizo y cortes de luz."
+ },
+ {
+  "titulo_trabajo": "Cayó un árbol sobre un auto de Uber en Barrio Norte durante el temporal y el conductor se salvó",
+  "seccion": "Sociedad",
+  "ids": [
+   65,
+   112,
+   143,
+   160,
+   173,
+   175,
+   186,
+   187,
+   191,
+   196
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "El sitio ya publicó el relato del chofer (id 112), aunque no figura en portada. Conviene integrarlo a la nota del temporal."
+ },
+ {
+  "titulo_trabajo": "Pronóstico en Tucumán: fin de semana caluroso, hasta 38 °C y tormentas en la semana de Navidad",
+  "seccion": "Clima",
+  "ids": [
+   6,
+   7,
+   17,
+   57,
+   64,
+   66,
+   67,
+   75,
+   86,
+   91,
+   102,
+   111,
+   139,
+   140,
+   141,
+   142,
+   289,
+   348,
+   46,
+   337,
+   379
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Los medios dan datos contradictorios para hoy (26 °C con tormentas vs. sol). Unificar con el SMN."
+ },
+ {
+  "titulo_trabajo": "Una falla de alta tensión dejó sin luz a Yerba Buena, Villa Carmela y el oeste de la Capital; EDET restableció el servicio",
+  "seccion": "Sociedad",
+  "ids": [
+   9,
+   21,
+   27,
+   30,
+   32,
+   33,
+   38,
+   41,
+   69
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "El servicio ya fue restablecido. Pedir a EDET la causa de la falla en la ET Tucumán Oeste y la cantidad de usuarios afectados."
+ },
+ {
+  "titulo_trabajo": "Buscan a un pescador de 39 años desaparecido en El Cadillal y la familia pide voluntarios con lanchas",
+  "seccion": "Policiales",
+  "ids": [
+   5,
+   326
+  ],
+  "cercania": 10,
+  "impacto": 9,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Actualizar el estado del rastrillaje con Bomberos/ Policía lacustre."
+ },
+ {
+  "titulo_trabajo": "Murió un motociclista al chocar contra un camión en el acceso a la rotonda de Famaillá, sobre la ruta 323",
+  "seccion": "Policiales",
+  "ids": [
+   2,
+   19
+  ],
+  "cercania": 9,
+  "impacto": 7,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar la identidad de la víctima."
+ },
+ {
+  "titulo_trabajo": "Murió el joven baleado en la rotonda de San Cayetano",
+  "seccion": "Policiales",
+  "ids": [
+   8
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear si hay detenidos y si la causa pasa a homicidio."
+ },
+ {
+  "titulo_trabajo": "Allanamientos en Famaillá por una millonaria estafa a Mercado Libre",
+  "seccion": "Policiales",
+  "ids": [
+   16,
+   84
+  ],
+  "cercania": 9,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "A dos meses de la desaparición del senderista Raúl Moyano, una amiga publicó un mensaje",
+  "seccion": "Sociedad",
+  "ids": [
+   20,
+   164
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Averiguar si hay novedades en la causa."
+ },
+ {
+  "titulo_trabajo": "Desempleo del 8,3%: cómo quedaron Tucumán y Tafí Viejo y por qué la provincia encabeza el NOA",
+  "seccion": "Economía",
+  "ids": [
+   37,
+   62,
+   72,
+   93,
+   117,
+   174,
+   246,
+   270
+  ],
+  "cercania": 7,
+  "impacto": 9,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": true,
+  "en_tendencia": false,
+  "nota": "Actualizar la nota de portada con los datos locales: 240.000 personas con problemas de empleo y uno de cada cuatro ocupados que busca un segundo ingreso."
+ },
+ {
+  "titulo_trabajo": "El Gobierno evalúa dar asueto administrativo el 23 y el 30 de diciembre",
+  "seccion": "Política",
+  "ids": [
+   106,
+   179,
+   185,
+   256,
+   260,
+   335,
+   355,
+   359,
+   372,
+   380
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Actualizar solo si sale el decreto."
+ },
+ {
+  "titulo_trabajo": "Aguinaldo de diciembre: el miércoles empieza el pago a los estatales tucumanos",
+  "seccion": "Economía",
+  "ids": [
+   148
+  ],
+  "cercania": 10,
+  "impacto": 9,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Pedir el cronograma completo por terminación de documento o por repartición."
+ },
+ {
+  "titulo_trabajo": "Desde hoy está disponible la ayuda social de $200.000 para municipales de la Capital",
+  "seccion": "Municipios",
+  "ids": [
+   87,
+   242
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Transporte rural en Tucumán: desde el 1 de enero no se podrá pagar el pasaje en efectivo",
+  "seccion": "Sociedad",
+  "ids": [
+   39
+  ],
+  "cercania": 9,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Explicar los medios de pago habilitados y dónde se cargan."
+ },
+ {
+  "titulo_trabajo": "Desde enero se podrán transferir autos y motos usados 100% online y un 20% más barato",
+  "seccion": "Economía",
+  "ids": [
+   182,
+   227
+  ],
+  "cercania": 6,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Explosivos en YPF y Correo Argentino: Milei denunció intentos de atentado y el Gobierno refuerza la seguridad",
+  "seccion": "Política",
+  "ids": [
+   110,
+   152,
+   166,
+   272,
+   354
+  ],
+  "cercania": 3,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": true,
+  "en_tendencia": false,
+  "nota": "Sumar a la nota de portada el mensaje de Milei y el del CEO de YPF."
+ },
+ {
+  "titulo_trabajo": "Reelección de Jaldo: la oposición prepara su respuesta ante la Corte Suprema",
+  "seccion": "Política",
+  "ids": [
+   159,
+   165,
+   167,
+   228,
+   384,
+   306
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear el plazo para contestar."
+ },
+ {
+  "titulo_trabajo": "Suspensión de las PASO: la negociación del peronismo y el giro de Jaldo",
+  "seccion": "Política",
+  "ids": [
+   48,
+   96,
+   135,
+   109
+  ],
+  "cercania": 8,
+  "impacto": 4,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Caso Érika Álvarez: Nadima Pecci admitió una cena con el militar Sosa pero negó vínculos y otro testigo desvinculó a Chicho Díaz",
+  "seccion": "Policiales",
+  "ids": [
+   68,
+   133,
+   147
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Cámara Civil: aceptan siete inhibiciones en la causa contable de la Asociación de Magistrados y hay cruce entre camaristas",
+  "seccion": "Política",
+  "ids": [
+   31
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Presupuesto Participativo: más de 5.000 vecinos votaron obras para sus barrios, casi el doble que en 2025",
+  "seccion": "Municipios",
+  "ids": [
+   88,
+   197,
+   230,
+   259,
+   271,
+   312,
+   316,
+   238,
+   52
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Pedir la lista de los proyectos ganadores."
+ },
+ {
+  "titulo_trabajo": "Ley de Biocombustibles: el sector azucarero tucumano celebra más cupo de bioetanol",
+  "seccion": "Economía",
+  "ids": [
+   115,
+   195,
+   292,
+   329,
+   331,
+   368
+  ],
+  "cercania": 7,
+  "impacto": 7,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Explicar qué cambia para los ingenios y para el empleo."
+ },
+ {
+  "titulo_trabajo": "Segunda condena a Rodolfo Burgos por abusar sexualmente de su hija",
+  "seccion": "Policiales",
+  "ids": [
+   60
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "A 25 años de diciembre de 2001 en Tucumán: saqueos, represión y hambre",
+  "seccion": "Sociedad",
+  "ids": [
+   61,
+   74
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Nota de efeméride."
+ },
+ {
+  "titulo_trabajo": "Agenda navideña en Tucumán: ferias, espectáculos y el concierto La Ciudad Canta en la plaza Independencia",
+  "seccion": "Espectáculos",
+  "ids": [
+   18,
+   34,
+   35,
+   264,
+   214,
+   291,
+   295,
+   356,
+   387,
+   385
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear si la tormenta altera la agenda de hoy."
+ },
+ {
+  "titulo_trabajo": "Arrancan las vacaciones para 453.000 escolares tucumanos y hay 12.500 alumnos menos por la baja de la natalidad",
+  "seccion": "Sociedad",
+  "ids": [
+   121,
+   158
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Trabajadores de garages de Tucumán acordaron un aumento salarial del 28,01%",
+  "seccion": "Economía",
+  "ids": [
+   103
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Santista Textil: los trabajadores reclaman un cronograma de pago de los sueldos atrasados",
+  "seccion": "Economía",
+  "ids": [
+   247,
+   305
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Incertidumbre por los puestos de trabajo en Coca-Cola Tucumán",
+  "seccion": "Economía",
+  "ids": [
+   177
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Consultar al gremio y a la empresa."
+ },
+ {
+  "titulo_trabajo": "Elecciones en Camioneros de Tucumán: César Torres se proclamó ganador y la disputa llegó a la Justicia",
+  "seccion": "Política",
+  "ids": [
+   81
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Lluvias y enfermedades afectan la próxima cosecha de limón y Simoca concentra la caña sin cosechar",
+  "seccion": "Economía",
+  "ids": [
+   122,
+   123
+  ],
+  "cercania": 9,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "San Miguel de Tucumán quedó cuarta en el ranking de la UBA de mejores ciudades para vivir",
+  "seccion": "Sociedad",
+  "ids": [
+   83,
+   237,
+   252
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "La inflación de noviembre bajó en todas las provincias con medición propia",
+  "seccion": "Economía",
+  "ids": [
+   193,
+   266,
+   267
+  ],
+  "cercania": 5,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Combinar con el costo de crianza en Tucumán (id 381)."
+ },
+ {
+  "titulo_trabajo": "Criar a un hijo costó $615.908 en noviembre y superó la inflación tucumana",
+  "seccion": "Economía",
+  "ids": [
+   381
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Puede vincularse con la búsqueda en tendencia de AUH."
+ },
+ {
+  "titulo_trabajo": "El consumo de carne vacuna es el más bajo en 20 años",
+  "seccion": "Economía",
+  "ids": [
+   118
+  ],
+  "cercania": 5,
+  "impacto": 7,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Milei hablará por cadena nacional el martes",
+  "seccion": "Política",
+  "ids": [
+   89,
+   248
+  ],
+  "cercania": 5,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "El Senado aprobó el Presupuesto 2027",
+  "seccion": "Política",
+  "ids": [
+   342
+  ],
+  "cercania": 5,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Revisar qué partidas recibe Tucumán."
+ },
+ {
+  "titulo_trabajo": "Terminal de Tucumán: personas con discapacidad denuncian el cierre de la oficina de la CNRT y trabas para obtener pasajes",
+  "seccion": "Sociedad",
+  "ids": [
+   97
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "El Concejo aprobó la Emergencia Hídrica y el Presupuesto 2027 de la Capital",
+  "seccion": "Municipios",
+  "ids": [
+   374,
+   371
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Explicar qué habilita la emergencia hídrica."
+ },
+ {
+  "titulo_trabajo": "Jaldo refuerza las obras contra inundaciones y la limpieza del Canal Sur",
+  "seccion": "Municipios",
+  "ids": [
+   14,
+   308
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "El PRO eligió a Federico Yubrin como candidato a intendente de la Capital",
+  "seccion": "Política",
+  "ids": [
+   169
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Chanta, aliado de Jaldo, enfrenta cuatro juicios de cuentas",
+  "seccion": "Política",
+  "ids": [
+   161
+  ],
+  "cercania": 9,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Verificar los datos antes de publicar."
+ },
+ {
+  "titulo_trabajo": "Video viral: vigías municipales golpean y reducen a un cuidacoches",
+  "seccion": "Municipios",
+  "ids": [
+   282
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Pedir la versión de la Municipalidad."
+ },
+ {
+  "titulo_trabajo": "Una beba terminó en el hospital tras ser atropellada por una bicicleta en la plaza Bernabé Aráoz",
+  "seccion": "Sociedad",
+  "ids": [
+   279
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Compró una moto de $8,8 millones con un cheque robado y quedó en prisión preventiva",
+  "seccion": "Policiales",
+  "ids": [
+   373
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Detuvieron a un hombre que amenazó a su hijastra con un revólver",
+  "seccion": "Policiales",
+  "ids": [
+   231
+  ],
+  "cercania": 9,
+  "impacto": 4,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar que el hecho ocurrió en Tucumán."
+ },
+ {
+  "titulo_trabajo": "La Iglesia volvió a pedir una actitud definida frente al narcotráfico",
+  "seccion": "Sociedad",
+  "ids": [
+   94
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Egresaron 75 nuevos oficiales de la Policía de Tucumán",
+  "seccion": "Policiales",
+  "ids": [
+   44,
+   241
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Operativos municipales del 21 al 23 de diciembre: castración, dengue, salud de la mujer y Eco Canje",
+  "seccion": "Municipios",
+  "ids": [
+   206,
+   253,
+   285,
+   286,
+   290
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Puede ir como servicio en una sola nota."
+ },
+ {
+  "titulo_trabajo": "Recomendaciones de Salud para cuidar a los adultos mayores durante las fiestas",
+  "seccion": "Salud",
+  "ids": [
+   263,
+   275,
+   361
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 6,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Entregaron certificados de especialidades médicas a profesionales del sur tucumano",
+  "seccion": "Salud",
+  "ids": [
+   1,
+   162
+  ],
+  "cercania": 9,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Trasladaron en el avión sanitario a un tucumano que había sufrido un infarto en Catamarca",
+  "seccion": "Salud",
+  "ids": [
+   239,
+   288,
+   300
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Jaldo cerró en Simoca el ciclo lectivo 2026 en la escuela Josefa Díaz",
+  "seccion": "Política",
+  "ids": [
+   262,
+   364,
+   376
+  ],
+  "cercania": 9,
+  "impacto": 2,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "El Registro Inmobiliario renovó el 80% de su edificio histórico",
+  "seccion": "Sociedad",
+  "ids": [
+   280,
+   322
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Una empresa tucumana ganó un millón de dólares en una competencia en Abu Dabi",
+  "seccion": "Economía",
+  "ids": [
+   283
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Columna: la Navidad selectiva de Chahla, la suba tarifaria y el frente de LLA",
+  "seccion": "Opinión",
+  "ids": [
+   346,
+   347
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Es una columna de La Gaceta; sirve como insumo."
+ },
+ {
+  "titulo_trabajo": "Liga Tucumana: Jorge Newbery y Atlético Concepción buscan el primer pasaje a la final",
+  "seccion": "Deportes",
+  "ids": [
+   352
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Monteros Vóley ganó su 14° título consecutivo del Anual Tucumano",
+  "seccion": "Deportes",
+  "ids": [
+   391
+  ],
+  "cercania": 9,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "El turf tucumano cierra el año con el clásico Carlos Pellegrini",
+  "seccion": "Deportes",
+  "ids": [
+   200
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "River y Belgrano definen el Trofeo de Campeones",
+  "seccion": "Deportes",
+  "ids": [
+   54,
+   243
+  ],
+  "cercania": 3,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Misiones votará el 4 de abril de 2027, separada de Nación",
+  "seccion": "Política",
+  "ids": [
+   181,
+   204,
+   207,
+   216,
+   229,
+   250,
+   274
+  ],
+  "cercania": 2,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ }
+]
