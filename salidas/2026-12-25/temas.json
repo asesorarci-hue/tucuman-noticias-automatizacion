@@ -1,0 +1,975 @@
+[
+ {
+  "titulo_trabajo": "Fuga de gas de alta presión en Roca y Colón: evacuaron seis manzanas y trabajan para el regreso de los vecinos",
+  "seccion": "Sociedad",
+  "ids": [
+   7,
+   8,
+   21,
+   26,
+   28,
+   29,
+   33,
+   37,
+   43,
+   44,
+   45,
+   50,
+   51,
+   52,
+   56,
+   59,
+   62,
+   67,
+   69,
+   70,
+   73,
+   78,
+   79,
+   99,
+   102,
+   105
+  ],
+  "cercania": 10,
+  "impacto": 10,
+  "linea": 10,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": true,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear con Naturgy y Defensa Civil si los vecinos ya volvieron, si siguen los cortes de luz y gas en la zona y cuál fue la causa de la rotura. Sumar las recomendaciones oficiales y los videos."
+ },
+ {
+  "titulo_trabajo": "Temporal de Nochebuena en Tucumán: granizo, calles inundadas, cortes de luz y daños tras una térmica de casi 51 grados",
+  "seccion": "Sociedad",
+  "ids": [
+   39,
+   42,
+   57,
+   68,
+   75,
+   77,
+   82,
+   85,
+   93,
+   96,
+   101,
+   104,
+   114,
+   125,
+   130,
+   133,
+   147,
+   171,
+   175,
+   177,
+   186,
+   193,
+   138,
+   195,
+   196,
+   207,
+   211,
+   215,
+   219,
+   227,
+   240,
+   244,
+   254,
+   256,
+   282,
+   286,
+   288,
+   303,
+   180,
+   291
+  ],
+  "cercania": 10,
+  "impacto": 9,
+  "linea": 10,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Cadena 3 habla de un muerto: confirmarlo. Tafí Viejo fue de las zonas más afectadas y cayó un árbol sobre la Ruta 307. La portada ya tiene el granizo en Monteros: integrarlo a esta nota."
+ },
+ {
+  "titulo_trabajo": "Rescataron a una familia con una bebé de 21 días tras el desborde de un canal en El Colmenar",
+  "seccion": "Sociedad",
+  "ids": [
+   10,
+   41,
+   88
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Puede ir como recuadro de la nota del temporal."
+ },
+ {
+  "titulo_trabajo": "Clima en Tucumán: alerta amarilla por tormentas para este viernes y baja de temperatura hacia el fin de semana",
+  "seccion": "Clima",
+  "ids": [
+   0,
+   14,
+   17,
+   18,
+   30,
+   46,
+   47,
+   94,
+   110,
+   121,
+   128,
+   142,
+   143,
+   150,
+   151,
+   155,
+   156,
+   157,
+   132,
+   255,
+   323
+  ],
+  "cercania": 10,
+  "impacto": 10,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": true,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Chequear en el SMN qué alertas siguen vigentes hoy (amarilla por tormentas y naranja o roja por calor) y para qué zonas. Muy buscado: clima tucuman y tiempo de mañana."
+ },
+ {
+  "titulo_trabajo": "Apagones en el NOA: Salta y Jujuy denunciaron a Nación y a Transener, y en Tucumán los cortes afectaron al 73% de los usuarios",
+  "seccion": "Política",
+  "ids": [
+   23,
+   48,
+   61,
+   72,
+   113,
+   115,
+   126,
+   167,
+   197,
+   201,
+   209,
+   217,
+   221,
+   222,
+   224,
+   232,
+   238,
+   245,
+   250,
+   257,
+   259,
+   280,
+   302,
+   304,
+   322
+  ],
+  "cercania": 7,
+  "impacto": 8,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Buscar la postura oficial de Tucumán: según Los Primeros, la provincia se sumó al reclamo."
+ },
+ {
+  "titulo_trabajo": "Vecinos sin luz durante días: quejas contra EDET y retención de operarios en 25 de Mayo al 2300",
+  "seccion": "Sociedad",
+  "ids": [
+   266,
+   297,
+   318
+  ],
+  "cercania": 10,
+  "impacto": 9,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Consultar a EDET y al ERSEPT si quedan usuarios sin servicio. Se puede combinar con la nota de los apagones en el NOA."
+ },
+ {
+  "titulo_trabajo": "Estatales de Tucumán: aumento del 6,1% y un sueldo mínimo de alrededor de $1.140.000",
+  "seccion": "Economía",
+  "ids": [
+   54,
+   185,
+   216,
+   220
+  ],
+  "cercania": 10,
+  "impacto": 9,
+  "linea": 10,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Precisar las fechas de cobro y cuándo llega el próximo aumento."
+ },
+ {
+  "titulo_trabajo": "Mapa de salarios privados por provincia: dónde se paga más y en qué lugar queda Tucumán",
+  "seccion": "Economía",
+  "ids": [
+   11,
+   13,
+   20,
+   80,
+   92,
+   98,
+   117,
+   120,
+   123
+  ],
+  "cercania": 5,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Buscar en el informe el dato de Tucumán y compararlo con el resto del NOA."
+ },
+ {
+  "titulo_trabajo": "Las ventas navideñas crecieron apenas 0,1% en un contexto de promociones",
+  "seccion": "Economía",
+  "ids": [
+   22
+  ],
+  "cercania": 5,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Se puede combinar con la nota de la canasta navideña que ya está en portada."
+ },
+ {
+  "titulo_trabajo": "Operativo \"Empanada blanca\": una avioneta, una camioneta y casi media tonelada de cocaína, con un ex deportista olímpico detenido",
+  "seccion": "Policiales",
+  "ids": [
+   6,
+   25,
+   31
+  ],
+  "cercania": 8,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Verificar si el operativo ocurrió en Tucumán o qué vínculo tiene con la provincia."
+ },
+ {
+  "titulo_trabajo": "Caso Érika: narcotráfico, violencia y poder detrás del femicidio",
+  "seccion": "Policiales",
+  "ids": [
+   64,
+   71
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Es una nota de contexto: revisar si hay novedades en la causa."
+ },
+ {
+  "titulo_trabajo": "Tras el fallo de la Corte sobre Formosa, se reordena el peronismo tucumano: la reelección de Jaldo y la posible candidatura de Manzur",
+  "seccion": "Política",
+  "ids": [
+   36,
+   95,
+   187,
+   251,
+   90,
+   315
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 10,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Sumar las críticas de la oposición y precisar si la Corte tucumana tiene que definir la reelección."
+ },
+ {
+  "titulo_trabajo": "Declararon en rebeldía a cuatro aliados de Jaldo",
+  "seccion": "Política",
+  "ids": [
+   162
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear en qué causa y quiénes son."
+ },
+ {
+  "titulo_trabajo": "Mensajes navideños de Jaldo y de la dirigencia política: \"Ha sido un año difícil\"",
+  "seccion": "Política",
+  "ids": [
+   84
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 8,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Los Ralos: murió un bebé de 1 año y 9 meses tras caer en una pileta",
+  "seccion": "Policiales",
+  "ids": [
+   202,
+   231,
+   249,
+   301
+  ],
+  "cercania": 9,
+  "impacto": 6,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Accidente fatal con dos muertos en Los Aguirre",
+  "seccion": "Policiales",
+  "ids": [
+   237
+  ],
+  "cercania": 9,
+  "impacto": 6,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Accidente fatal en la autopista General San Martín",
+  "seccion": "Policiales",
+  "ids": [
+   144
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Verificar si es el mismo siniestro de Los Aguirre, que ya está publicado."
+ },
+ {
+  "titulo_trabajo": "Motociclista en grave estado tras caer cuando un colectivo enganchó un cable",
+  "seccion": "Policiales",
+  "ids": [
+   173
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "\"Digital Cars\": condenaron a un comerciante de autos por 15 estafas",
+  "seccion": "Policiales",
+  "ids": [
+   261,
+   148
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Secuestraron en Chaco un camión buscado por una causa de estafa en Tucumán",
+  "seccion": "Policiales",
+  "ids": [
+   100,
+   103,
+   192
+  ],
+  "cercania": 7,
+  "impacto": 3,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Coincide con la búsqueda 'vehículo'."
+ },
+ {
+  "titulo_trabajo": "Atacó a un hombre con una maza, siguió golpeándolo inconsciente y destrozó un local",
+  "seccion": "Policiales",
+  "ids": [
+   58
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar que el hecho ocurrió en Tucumán."
+ },
+ {
+  "titulo_trabajo": "Detuvieron a dos mujeres por el robo de $20 millones con la modalidad de punguismo",
+  "seccion": "Policiales",
+  "ids": [
+   210
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Detuvieron a dos hombres que intentaban robar una camioneta con un inhibidor de señal",
+  "seccion": "Policiales",
+  "ids": [
+   212
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Coincide con la búsqueda 'vehículo'."
+ },
+ {
+  "titulo_trabajo": "Qué pasó con Pichón López en Villa 9 de Julio",
+  "seccion": "Policiales",
+  "ids": [
+   190,
+   194
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear el parte policial."
+ },
+ {
+  "titulo_trabajo": "La Justicia ordenó reincorporar a un trabajador despedido en 2020 y pagarle $26,9 millones",
+  "seccion": "Sociedad",
+  "ids": [
+   55
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Atlético Tucumán sumó a Gerónimo Poblete y Gonzalo Carneiro, los primeros refuerzos de Troglio",
+  "seccion": "Deportes",
+  "ids": [
+   178,
+   253,
+   274,
+   308
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 10,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Se puede sumar el préstamo del jugador de Boca (id 76)."
+ },
+ {
+  "titulo_trabajo": "Boca prestó a Atlético Tucumán un jugador relegado tras rechazar una oferta de Rumania",
+  "seccion": "Deportes",
+  "ids": [
+   76
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar quién es el jugador."
+ },
+ {
+  "titulo_trabajo": "Atlético Tucumán y Deportivo Madryn, el cruce más lejano de la Liga Profesional 2027",
+  "seccion": "Deportes",
+  "ids": [
+   235,
+   258,
+   263,
+   271,
+   281,
+   285,
+   295,
+   307,
+   309,
+   312,
+   313,
+   317
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Coincide con la búsqueda 'vuelo' por el viaje."
+ },
+ {
+  "titulo_trabajo": "San Martín recupera a dos viejos conocidos para pelear arriba",
+  "seccion": "Deportes",
+  "ids": [
+   225
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Suben las entradas del fútbol argentino: cuánto costará ver a Atlético y San Martín en 2027",
+  "seccion": "Deportes",
+  "ids": [
+   182,
+   239
+  ],
+  "cercania": 8,
+  "impacto": 6,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "LV12 tiene el dato local de Atlético y San Martín: se puede sumar a la nota publicada."
+ },
+ {
+  "titulo_trabajo": "Mateo Carreras, el tucumano que fue el máximo tryman de Los Pumas en 2026",
+  "seccion": "Deportes",
+  "ids": [
+   65
+  ],
+  "cercania": 8,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Pablo Pacheco, el futbolista tucumano que pasó de 2.715 a más de 136.000 seguidores en un día",
+  "seccion": "Deportes",
+  "ids": [
+   248,
+   278,
+   290
+  ],
+  "cercania": 10,
+  "impacto": 1,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Por séptimo año, el Papá Noel runner tucumano salió a trotar en Navidad",
+  "seccion": "Sociedad",
+  "ids": [
+   24,
+   83,
+   124
+  ],
+  "cercania": 10,
+  "impacto": 1,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Una nena tucumana regaló todos sus juguetes para Navidad",
+  "seccion": "Sociedad",
+  "ids": [
+   183,
+   214
+  ],
+  "cercania": 10,
+  "impacto": 1,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Navidad en el Hospital de Niños: regalos y visitas para los chicos internados",
+  "seccion": "Salud",
+  "ids": [
+   5,
+   16,
+   109,
+   168,
+   226
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Más de 2.200 pacientes atendidos en las guardias de los hospitales en Navidad",
+  "seccion": "Salud",
+  "ids": [
+   1
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Pedir el desglose por causa (calor, accidentes, pirotecnia)."
+ },
+ {
+  "titulo_trabajo": "Una Navidad Diferente: el festejo solidario de Nochebuena en Central Córdoba",
+  "seccion": "Sociedad",
+  "ids": [
+   40,
+   213,
+   273
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Cómo funcionan los colectivos, la Asistencia Pública y la recolección de basura en Navidad",
+  "seccion": "Municipios",
+  "ids": [
+   87,
+   91,
+   106,
+   108,
+   107
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Es una nota de servicio para hoy."
+ },
+ {
+  "titulo_trabajo": "Restablecieron el funcionamiento de la línea de emergencias 107",
+  "seccion": "Salud",
+  "ids": [
+   189,
+   270
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Averiguar cuánto tiempo estuvo caída la línea y por qué."
+ },
+ {
+  "titulo_trabajo": "Confirmaron que cinco cóndores andinos murieron envenenados con carbofurano en Tucumán",
+  "seccion": "Sociedad",
+  "ids": [
+   298,
+   306
+  ],
+  "cercania": 9,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Averiguar si hay una investigación penal."
+ },
+ {
+  "titulo_trabajo": "La SAT terminó de perforar un nuevo pozo de agua en Yerba Buena",
+  "seccion": "Municipios",
+  "ids": [
+   275
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Preguntar qué barrios va a abastecer y cuándo entra en servicio."
+ },
+ {
+  "titulo_trabajo": "Eliminan el efectivo en los peajes del Norte argentino",
+  "seccion": "Economía",
+  "ids": [
+   188
+  ],
+  "cercania": 6,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Precisar desde cuándo rige y qué peajes de Tucumán alcanza. Coincide con la búsqueda 'vehículo'."
+ },
+ {
+  "titulo_trabajo": "La economía argentina cierra 2026 con estancamiento y más desempleo",
+  "seccion": "Economía",
+  "ids": [
+   264
+  ],
+  "cercania": 5,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Milei envió un saludo navideño con tono electoral y la Iglesia le dejó un mensaje",
+  "seccion": "Política",
+  "ids": [
+   2,
+   181,
+   184,
+   241
+  ],
+  "cercania": 3,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Tucumán destinó $145 millones a herramientas y microcréditos para emprendedores del interior",
+  "seccion": "Economía",
+  "ids": [
+   272
+  ],
+  "cercania": 9,
+  "impacto": 4,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Elecciones en Camioneros de Tucumán: César Torres se proclamó ganador y la disputa terminó en la Justicia",
+  "seccion": "Política",
+  "ids": [
+   136
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Se puede combinar con la disputa por la Uatre (id 165)."
+ },
+ {
+  "titulo_trabajo": "La disputa judicial por la Uatre vuelve a Tucumán",
+  "seccion": "Política",
+  "ids": [
+   165
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Una bioquímica tucumana dirigirá un prestigioso instituto científico en Alemania",
+  "seccion": "Sociedad",
+  "ids": [
+   310
+  ],
+  "cercania": 8,
+  "impacto": 2,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Crean una funeraria para despedir a las mascotas en Tucumán",
+  "seccion": "Sociedad",
+  "ids": [
+   119
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 5,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Urge mejorar el estado de las rutas nacionales",
+  "seccion": "Opinión",
+  "ids": [
+   163
+  ],
+  "cercania": 7,
+  "impacto": 4,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ }
+]
