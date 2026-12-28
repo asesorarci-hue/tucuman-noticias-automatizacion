@@ -47,6 +47,7 @@ def subir(nota: dict) -> tuple[str, str]:
         return wordpress.crear_borrador(nota), "Borrador en WordPress"
     except Exception as e:  # noqa: BLE001 - el texto ya está guardado; se reintenta en la próxima corrida
         print(f"  WordPress: {e}", file=sys.stderr)
+        ERRORES.append(f"WordPress ({nota['titulo']}): {e}")
         return "", f"Error al subir: {str(e)[:80]}"
 
 
@@ -58,6 +59,9 @@ def dias_a_procesar(salida: Path, hoy: str, n: int = DIAS_A_REVISAR) -> list[str
     dias = sorted(d.name for d in salida.glob("????-??-??")
                   if d.name <= hoy and (d / f"seleccion-{d.name}.json").exists())
     return dias[-n:]
+
+
+ERRORES: list[str] = []
 
 
 def procesar_dia(fecha: str, salida: Path, temas_pedidos: list[str] | None, ws, hechos: dict, tope: int) -> int:
@@ -92,6 +96,7 @@ def procesar_dia(fecha: str, salida: Path, temas_pedidos: list[str] | None, ws, 
             nota = redactar.redactar(fila, notas_tema.get(tema, []), fecha)
         except Exception as e:  # noqa: BLE001 - un tema que falla no frena al resto
             print(f"  No se pudo redactar: {e}", file=sys.stderr)
+            ERRORES.append(f"{tema}: {e}")
             if ws:
                 planilla.agregar(ws, planilla.fila(fecha, tema, None, "", f"Error al redactar: {str(e)[:80]}"))
             continue
@@ -151,10 +156,20 @@ def main() -> None:
         ws = planilla.hoja()
         hechos = planilla.ya_hechos(ws)
 
+    if bool(os.environ.get("WP_USER")) != bool(os.environ.get("WP_APP_PASSWORD")):
+        falta = "WP_APP_PASSWORD" if os.environ.get("WP_USER") else "WP_USER"
+        print(f"AVISO: falta el secreto {falta}; los textos no se suben a WordPress.")
+        ERRORES.append(f"Falta el secreto {falta}")
     print(f"Días a revisar: {', '.join(dias)}")
     tope = a.tope
     for fecha in (dias[-1:] if a.tema else dias):
         tope -= procesar_dia(fecha, salida, a.tema, ws, hechos, max(tope, 0))
+    if ERRORES:
+        # Que la corrida quede en rojo en Actions, para que se vea que algo falló.
+        print(f"\nTerminó con {len(ERRORES)} problema(s):", file=sys.stderr)
+        for e in ERRORES:
+            print(f"- {e}", file=sys.stderr)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
