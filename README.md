@@ -56,13 +56,9 @@ Hasta 15 notas por corrida (`redaccion/config.py`); lo que quede sale en la corr
 
 ### Conectar WordPress
 
-Las notas del sitio son un tipo propio de Pods (`noticia`) y hoy no están expuestas en la API, y Wordfence bloquea las contraseñas de aplicación. Un administrador tiene que:
+Las notas del sitio son el tipo `noticia` de Pods (`/wp-json/wp/v2/noticias`), con las taxonomías `seccion` y `edicion` (una edición por día, con slug `DDMMAAAA`). El borrador se crea con su sección y, si ya existe, la edición del día; un Colaborador no puede crear la edición, así que si falta la asigna el editor. El tipo no expone un campo de bajada por REST: la bajada va como primer párrafo en negrita y el editor la pasa a su lugar.
 
-1. En *Wordfence → Login Security → Settings*, destildar "Disable WordPress application passwords".
-2. En *Pods Admin → Edit Pods → noticia → Advanced Options*, activar **Enable REST API**, y habilitar en REST los campos de sección y bajada.
-3. En el perfil del usuario de WordPress de la automatización, crear una contraseña de aplicación y cargar en el repositorio los secretos `WP_USER` y `WP_APP_PASSWORD`.
-
-Después hay que completar en `redaccion/config.py` el nombre de los campos de Pods (`WP_CAMPO_SECCION`, `WP_CAMPO_BAJADA`) y los ids de las secciones (`WP_SECCIONES`). Sin WordPress conectado, los textos quedan igual en la planilla. Cuando se conecta, la corrida siguiente sube los textos del día que faltaban.
+Para conectarlo, en el perfil del usuario de WordPress de la automatización (rol Colaborador) se crea una contraseña de aplicación y se cargan en el repositorio los secretos `WP_USER` (el nombre de usuario) y `WP_APP_PASSWORD` (la contraseña de aplicación). Los ids de las secciones están en `redaccion/config.py` (`WP_SECCIONES`). Sin WordPress conectado, los textos quedan igual en la planilla. Cuando se conecta, la corrida siguiente sube los textos del día que faltaban.
 
 ## Correr localmente
 

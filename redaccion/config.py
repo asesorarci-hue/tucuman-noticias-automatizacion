@@ -14,14 +14,18 @@ MAX_LECTURAS = 8
 # Pestaña de la planilla de Google donde quedan los textos.
 PESTANA_BORRADORES = "Borradores"
 
-# WordPress. El sitio guarda las notas en un tipo propio de Pods ("noticia").
-# Hace falta que el tipo y sus campos tengan activada la API REST en Pods,
-# y que Wordfence permita contraseñas de aplicación.
+# WordPress. Las notas son el tipo "noticia" de Pods (rest_base "noticias"), con
+# las taxonomías "seccion" y "edicion" (una por día, slug DDMMAAAA). Revisado el
+# 2026-12-28 en /wp-json/wp/v2/types y /wp-json/wp/v2/seccion.
 WP_URL = "https://www.tucumannoticias.com.ar"
-WP_TIPO = "noticia"          # rest_base del tipo de contenido
+WP_TIPO = "noticias"         # rest_base del tipo de contenido
 WP_ESTADO = "draft"          # borrador: lo publica el editor
-WP_CAMPO_BAJADA = None       # nombre del campo de Pods para la bajada; None = extracto
-WP_CAMPO_SECCION = None      # nombre del campo de Pods para la sección; None = no se asigna
-# Sección (como la usa la selección) -> id de la sección en WordPress.
-# Se completa cuando Pods exponga el campo. Ej.: {"Política": 189583}
-WP_SECCIONES: dict[str, int] = {}
+# El tipo "noticia" no expone un campo de bajada por REST. Mientras no lo haga,
+# la bajada va como primer párrafo en negrita y el editor la pasa a su lugar.
+WP_CAMPO_BAJADA = None
+# Sección de la selección -> id del término "seccion" en WordPress.
+WP_SECCIONES: dict[str, int] = {
+    "Política": 36, "Economía": 39, "Sociedad": 35, "Policiales": 40,
+    "Deportes": 38, "Municipios": 1397, "Salud": 800, "Clima": 35,
+    "Espectáculos": 375, "Opinión": 37,
+}

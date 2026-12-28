@@ -29,8 +29,9 @@ def test_html_a_texto():
 
 
 def test_post_de_wordpress():
-    d = wordpress.datos_del_post(NOTA)
-    assert d["status"] == "draft" and d["excerpt"] == NOTA["bajada"]
+    d = wordpress.datos_del_post(NOTA, edicion=3178)
+    assert d["status"] == "draft" and d["seccion"] == [39] and d["edicion"] == [3178]
+    assert d["content"].startswith("<p><strong>El pago comenzará el miércoles 16.</strong></p>")
     assert d["content"].endswith('<p><strong>Fuentes:</strong> <a href="https://www.comunicaciontucuman.gob.ar/x">Comunicación Tucumán</a></p>')
 
 

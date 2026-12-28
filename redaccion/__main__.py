@@ -100,8 +100,9 @@ def main() -> None:
             if ws:
                 planilla.agregar(ws, planilla.fila(fecha, tema, None, "", f"Error al redactar: {str(e)[:80]}"))
             continue
+        nota.update({"tema": tema, "fecha": fecha})
         wp, estado = subir(nota)
-        nota.update({"tema": tema, "fecha": fecha, "wordpress": wp, "estado": estado})
+        nota.update({"wordpress": wp, "estado": estado})
         (dir_borr / f"{slug(tema)}.json").write_text(json.dumps(nota, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"  {estado}: {nota['titulo']}")
         if ws:

@@ -26,29 +26,45 @@ def _url(ruta: str) -> str:
 
 
 def contenido(nota: dict) -> str:
-    """Cuerpo para WordPress: el texto y, al final, las fuentes con link."""
+    """Cuerpo para WordPress: la bajada (si no tiene campo propio), el texto y las fuentes."""
     fuentes = " · ".join(
         f'<a href="{html.escape(f["url"], quote=True)}">{html.escape(f["medio"])}</a>'
         for f in nota["fuentes"] if f.get("url"))
     pie = f"\n<p><strong>Fuentes:</strong> {fuentes}</p>" if fuentes else ""
-    return nota["cuerpo_html"].strip() + pie
+    bajada = "" if config.WP_CAMPO_BAJADA else f"<p><strong>{html.escape(nota['bajada'])}</strong></p>\n"
+    return bajada + nota["cuerpo_html"].strip() + pie
 
 
-def datos_del_post(nota: dict) -> dict:
+def datos_del_post(nota: dict, edicion: int | None = None) -> dict:
     datos = {"title": nota["titulo"], "content": contenido(nota), "status": config.WP_ESTADO}
     if config.WP_CAMPO_BAJADA:
         datos[config.WP_CAMPO_BAJADA] = nota["bajada"]
-    else:
-        datos["excerpt"] = nota["bajada"]
     seccion = config.WP_SECCIONES.get(nota["seccion"])
-    if config.WP_CAMPO_SECCION and seccion:
-        datos[config.WP_CAMPO_SECCION] = seccion
+    if seccion:
+        datos["seccion"] = [seccion]
+    if edicion:
+        datos["edicion"] = [edicion]
     return datos
+
+
+def edicion_del_dia(fecha: str) -> int | None:
+    """Id del término "edicion" del día (slug DDMMAAAA), si ya existe.
+    Un Colaborador no puede crearlo: si falta, el editor lo asigna."""
+    a, m, d = fecha.split("-")
+    try:
+        r = requests.get(_url("edicion"), params={"slug": f"{d}{m}{a}"}, timeout=30,
+                         headers={"User-Agent": "tucuman-noticias-redaccion"})
+        r.raise_for_status()
+        terminos = r.json()
+        return terminos[0]["id"] if terminos else None
+    except (requests.RequestException, ValueError, KeyError):
+        return None
 
 
 def crear_borrador(nota: dict) -> str:
     """Crea el borrador y devuelve el link para editarlo."""
-    r = requests.post(_url(config.WP_TIPO), json=datos_del_post(nota), auth=_auth(), timeout=60,
+    edicion = edicion_del_dia(nota["fecha"]) if nota.get("fecha") else None
+    r = requests.post(_url(config.WP_TIPO), json=datos_del_post(nota, edicion), auth=_auth(), timeout=60,
                       headers={"User-Agent": "tucuman-noticias-redaccion"})
     if r.status_code >= 400:
         raise RuntimeError(f"WordPress respondió {r.status_code}: {r.text[:300]}")
