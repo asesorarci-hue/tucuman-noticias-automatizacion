@@ -1,0 +1,48 @@
+name: Redacción de borradores
+
+on:
+  schedule:
+    - cron: "15 11-23 * * *"   # cada hora, de 8:15 a 20:15 hora de Tucumán (UTC-3)
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: "Día de la selección (AAAA-MM-DD). Vacío = hoy"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redaccion-borradores
+  cancel-in-progress: false
+
+jobs:
+  redaccion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q tests
+      - name: Redactar los temas marcados "Tomar"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          FECHA: ${{ inputs.fecha }}
+        run: python -m redaccion --salida salidas ${FECHA:+--fecha "$FECHA"}
+      - name: Guardar los textos en el repositorio
+        run: |
+          git config user.name "redaccion-borradores"
+          git config user.email "redaccion-borradores@users.noreply.github.com"
+          git add salidas
+          git diff --cached --quiet && exit 0
+          git commit -m "Borradores del $(TZ=America/Argentina/Tucuman date +%F)"
+          git pull --rebase origin main && git push
