@@ -2,7 +2,13 @@ name: Selección diaria
 
 on:
   schedule:
-    - cron: "0 10 * * *"   # 07:00 hora de Tucumán (UTC-3)
+    # GitHub atrasa mucho las tareas programadas en punto (en diciembre salían
+    # entre 5 y 9 horas tarde). Por eso hay varios horarios fuera del minuto 0:
+    # el primero que arranca hace la selección y los demás ven que ya está y no hacen nada.
+    - cron: "17 9 * * *"    # 06:17 hora de Tucumán (UTC-3)
+    - cron: "41 9 * * *"    # 06:41, respaldo
+    - cron: "13 10 * * *"   # 07:13, respaldo
+    - cron: "47 10 * * *"   # 07:47, respaldo
   workflow_dispatch: {}      # para correrla a mano desde la pestaña Actions
 
 permissions:
@@ -29,14 +35,22 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
-        run: python -m seleccion --salida salidas
+          EVENTO: ${{ github.event_name }}
+        run: |
+          git pull -q --ff-only origin main   # por si otra corrida ya guardó la selección
+          HOY=$(TZ=America/Argentina/Tucuman date +%F)
+          if [ "$EVENTO" = "schedule" ] && [ -f "salidas/$HOY/seleccion-$HOY.json" ]; then
+            echo "La selección de $HOY ya está hecha; no se vuelve a correr."
+            exit 0
+          fi
+          python -m seleccion --salida salidas
       - name: Guardar la planilla del día en el repositorio
         run: |
           git config user.name "seleccion-diaria"
           git config user.email "seleccion-diaria@users.noreply.github.com"
           git add salidas
           git diff --cached --quiet || git commit -m "Selección del $(TZ=America/Argentina/Tucuman date +%F)"
-          git push
+          git pull --rebase origin main && git push
       - uses: actions/upload-artifact@v4
         with:
           name: seleccion

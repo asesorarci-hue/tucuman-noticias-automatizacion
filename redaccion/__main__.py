@@ -19,7 +19,7 @@ import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import config, redactar, wordpress
+from . import config, planilla, redactar, wordpress
 
 
 def slug(texto: str) -> str:
@@ -50,44 +50,39 @@ def subir(nota: dict) -> tuple[str, str]:
         return "", f"Error al subir: {str(e)[:80]}"
 
 
-def main() -> None:
-    p = argparse.ArgumentParser(description="Redacción de borradores de Tucumán Noticias")
-    p.add_argument("--fecha", help="día de la selección (AAAA-MM-DD); por defecto, hoy en Tucumán")
-    p.add_argument("--salida", default="salidas")
-    p.add_argument("--tema", action="append", help="redactar este tema sin leer la planilla (se puede repetir)")
-    p.add_argument("--sin-planilla", action="store_true", help="no leer ni escribir la planilla de Google")
-    p.add_argument("--tope", type=int, default=config.TOPE_POR_CORRIDA)
-    a = p.parse_args()
+DIAS_A_REVISAR = 2  # hoy y el día anterior: un editor puede marcar tarde, o la selección de hoy no salió
 
-    fecha = a.fecha or (datetime.now(timezone.utc) - timedelta(hours=3)).strftime("%Y-%m-%d")
-    carpeta = Path(a.salida) / fecha
-    if not (carpeta / f"seleccion-{fecha}.json").exists():
-        print(f"No hay selección del {fecha} en {carpeta}.")
-        return
+
+def dias_a_procesar(salida: Path, hoy: str, n: int = DIAS_A_REVISAR) -> list[str]:
+    """Los últimos `n` días con selección guardada, hasta hoy inclusive, del más viejo al más nuevo."""
+    dias = sorted(d.name for d in salida.glob("????-??-??")
+                  if d.name <= hoy and (d / f"seleccion-{d.name}.json").exists())
+    return dias[-n:]
+
+
+def procesar_dia(fecha: str, salida: Path, temas_pedidos: list[str] | None, ws, hechos: dict, tope: int) -> int:
+    """Redacta los temas marcados de un día. Devuelve cuántos redactó."""
+    carpeta = salida / fecha
     filas, notas_tema = cargar_dia(carpeta, fecha)
     dir_borr = carpeta / "borradores"
     dir_borr.mkdir(exist_ok=True)
 
-    usar_planilla = bool(os.environ.get("GOOGLE_SHEET_ID")) and not a.sin_planilla
-    ws, hechos = None, {}
-    if usar_planilla:
-        from seleccion import planilla_google
-        from . import planilla
-        ws = planilla.hoja()
-        hechos = planilla.ya_hechos(ws)
-    if a.tema:
-        temas = a.tema
-    elif usar_planilla:
-        temas = [f["Tema"] for f in planilla_google.leer_marcas(fecha, "Tomar")]
+    if temas_pedidos:
+        temas = temas_pedidos
     else:
-        print("Sin planilla de Google: indicá los temas con --tema.")
-        return
+        from seleccion import planilla_google
+        try:
+            temas = [f["Tema"] for f in planilla_google.leer_marcas(fecha, "Tomar")]
+        except Exception as e:  # noqa: BLE001 - p. ej. la pestaña del día no existe
+            print(f"{fecha}: no pude leer las marcas ({e}).")
+            return 0
 
     pendientes = [t for t in temas if (fecha, t) not in hechos and not (dir_borr / f"{slug(t)}.json").exists()]
-    print(f"Marcados Tomar: {len(temas)}. Ya redactados: {len(temas) - len(pendientes)}. "
-          f"Se redactan ahora: {min(len(pendientes), a.tope)}.")
+    print(f"{fecha}: marcados Tomar: {len(temas)}. Ya redactados: {len(temas) - len(pendientes)}. "
+          f"Se redactan ahora: {min(len(pendientes), tope)}.")
 
-    for tema in pendientes[:a.tope]:
+    hechos_ahora = 0
+    for tema in pendientes[:tope]:
         fila = filas.get(tema)
         if not fila:
             print(f"- No encontré el tema en la selección: {tema}")
@@ -100,6 +95,7 @@ def main() -> None:
             if ws:
                 planilla.agregar(ws, planilla.fila(fecha, tema, None, "", f"Error al redactar: {str(e)[:80]}"))
             continue
+        hechos_ahora += 1
         nota.update({"tema": tema, "fecha": fecha})
         wp, estado = subir(nota)
         nota.update({"wordpress": wp, "estado": estado})
@@ -124,6 +120,41 @@ def main() -> None:
             if ws and (fecha, nota["tema"]) in hechos:
                 r = hechos[(fecha, nota["tema"])]
                 ws.update(range_name=f"J{r}:K{r}", values=[[wp, estado]])
+    return hechos_ahora
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description="Redacción de borradores de Tucumán Noticias")
+    p.add_argument("--fecha", help="día de la selección (AAAA-MM-DD); por defecto, hoy y el día anterior")
+    p.add_argument("--salida", default="salidas")
+    p.add_argument("--tema", action="append", help="redactar este tema sin leer la planilla (se puede repetir)")
+    p.add_argument("--sin-planilla", action="store_true", help="no leer ni escribir la planilla de Google")
+    p.add_argument("--tope", type=int, default=config.TOPE_POR_CORRIDA)
+    a = p.parse_args()
+
+    salida = Path(a.salida)
+    hoy = (datetime.now(timezone.utc) - timedelta(hours=3)).strftime("%Y-%m-%d")
+    if a.fecha:
+        dias = [a.fecha] if (salida / a.fecha / f"seleccion-{a.fecha}.json").exists() else []
+    else:
+        dias = dias_a_procesar(salida, hoy)
+    if not dias:
+        print(f"No hay selección guardada para {a.fecha or hoy} en {salida}.")
+        return
+
+    usar_planilla = bool(os.environ.get("GOOGLE_SHEET_ID")) and not a.sin_planilla
+    if not usar_planilla and not a.tema:
+        print("Sin planilla de Google: indicá los temas con --tema.")
+        return
+    ws, hechos = None, {}
+    if usar_planilla:
+        ws = planilla.hoja()
+        hechos = planilla.ya_hechos(ws)
+
+    print(f"Días a revisar: {', '.join(dias)}")
+    tope = a.tope
+    for fecha in (dias[-1:] if a.tema else dias):
+        tope -= procesar_dia(fecha, salida, a.tema, ws, hechos, max(tope, 0))
 
 
 if __name__ == "__main__":
