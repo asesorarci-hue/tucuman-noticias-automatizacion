@@ -41,11 +41,11 @@ Sin esos secretos la selección corre igual y deja solo los archivos en `salidas
 
 ## Corrida automática
 
-El workflow `.github/workflows/seleccion-diaria.yml` corre todos los días a las 7:00 (hora de Tucumán) en los servidores de GitHub. También se puede correr a mano desde la pestaña **Actions**, con **Run workflow**. Necesita el secreto `ANTHROPIC_API_KEY` en Settings → Secrets and variables → Actions.
+El workflow `.github/workflows/seleccion-diaria.yml` corre todos los días temprano en los servidores de GitHub. Como GitHub atrasa las tareas programadas, tiene cuatro horarios entre las 6:17 y las 7:47 (hora de Tucumán): el primero que arranca hace la selección y los demás no hacen nada. También se puede correr a mano desde la pestaña **Actions**, con **Run workflow**. Necesita el secreto `ANTHROPIC_API_KEY` en Settings → Secrets and variables → Actions.
 
 ## Redacción de borradores
 
-El workflow `.github/workflows/redaccion-borradores.yml` corre cada hora, de 8:15 a 20:15 (hora de Tucumán). Toma los temas que los editores marcaron **Tomar** en la pestaña del día y, para cada uno que todavía no se redactó:
+El workflow `.github/workflows/redaccion-borradores.yml` corre cada hora, de 8:15 a 20:15 (hora de Tucumán). Toma los temas que los editores marcaron **Tomar** en las pestañas de hoy y del día anterior y, para cada uno que todavía no se redactó:
 
 1. Claude busca y lee las notas originales en la web (no usa a Enterate Noticias, Tucumán Despierta ni Contexto) y redacta la nota con la guía de estilo del sitio: título, bajada, cuerpo, sección, fuentes citadas en el texto, avisos para el editor y foto sugerida. Si no encuentra una fuente confiable, no la redacta y lo avisa.
 2. Guarda la nota en `salidas/AAAA-MM-DD/borradores/`.

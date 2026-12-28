@@ -69,3 +69,12 @@ def test_redactar_sigue_tras_pause_turn():
     assert len(c.llamadas) == 2
     assert c.llamadas[1]["messages"][-1]["role"] == "assistant"
     assert c.llamadas[0]["model"] == config.MODELO
+
+
+def test_dias_a_procesar(tmp_path):
+    for d in ["2026-12-25", "2026-12-26", "2026-12-27"]:
+        (tmp_path / d).mkdir()
+        (tmp_path / d / f"seleccion-{d}.json").write_text("[]")
+    (tmp_path / "2026-12-29").mkdir()  # sin selección
+    assert principal.dias_a_procesar(tmp_path, "2026-12-28") == ["2026-12-26", "2026-12-27"]
+    assert principal.dias_a_procesar(tmp_path, "2026-12-26") == ["2026-12-25", "2026-12-26"]
