@@ -1,0 +1,1188 @@
+[
+ {
+  "titulo_trabajo": "Sigue sin aparecer Raúl Moyano, el docente jubilado desaparecido en el cerro Ñuñorco",
+  "seccion": "Sociedad",
+  "ids": [
+   2,
+   10,
+   28
+  ],
+  "cercania": 9,
+  "impacto": 6,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Lleva más de dos meses desaparecido. Chequear el estado de la búsqueda con la Policía y la Fiscalía."
+ },
+ {
+  "titulo_trabajo": "El dolor de la familia de Adrián Rivadeneira, el pescador tucumano",
+  "seccion": "Sociedad",
+  "ids": [
+   8,
+   12
+  ],
+  "cercania": 9,
+  "impacto": 4,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Reconstruir el caso: los títulos no explican qué le pasó."
+ },
+ {
+  "titulo_trabajo": "Falla en la red de alta tensión dejó sin luz al Gran Tucumán: ya se restableció el servicio y sigue el cruce por la causa",
+  "seccion": "Sociedad",
+  "ids": [
+   7,
+   208,
+   270,
+   195,
+   167,
+   264
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "El servicio ya está restablecido. Sumar las versiones cruzadas sobre la causa: Transener apunta a una central de YPF Luz. Pedir respuesta a EDET."
+ },
+ {
+  "titulo_trabajo": "Desempleo y costo de los alimentos en Tucumán: los datos oficiales del cierre de año",
+  "seccion": "Economía",
+  "ids": [
+   3,
+   200,
+   260,
+   151
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": true,
+  "en_tendencia": false,
+  "nota": "La portada solo tiene el 8,3% nacional; actualizar con el dato de Tucumán, la canasta de noviembre y la comparación con Santiago del Estero (0,8%)."
+ },
+ {
+  "titulo_trabajo": "Reelección de Jaldo: la oposición prepara su respuesta a la Corte Suprema",
+  "seccion": "Política",
+  "ids": [
+   29,
+   43,
+   140,
+   143,
+   81
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 10,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear la fecha límite para contestar a la Corte."
+ },
+ {
+  "titulo_trabajo": "Sin PASO, el PJ tucumano recalcula su armado para 2027",
+  "seccion": "Política",
+  "ids": [
+   103,
+   4,
+   76,
+   209,
+   247
+  ],
+  "cercania": 10,
+  "impacto": 4,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Combinar con la campaña de Manzur y las tensiones internas."
+ },
+ {
+  "titulo_trabajo": "Reestructuración del transporte: aseguran que no corre riesgo ninguna fuente de trabajo",
+  "seccion": "Municipios",
+  "ids": [
+   14
+  ],
+  "cercania": 10,
+  "impacto": 7,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar quién habla y qué cambios habrá en líneas y recorridos."
+ },
+ {
+  "titulo_trabajo": "Atlético Tucumán acumula 11 cheques rechazados por $176 millones y dos inhibiciones de la FIFA",
+  "seccion": "Deportes",
+  "ids": [
+   19,
+   34,
+   177,
+   181,
+   237
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Contextualizar con el informe de los once clubes endeudados con bancos."
+ },
+ {
+  "titulo_trabajo": "Atlético Tucumán está a un paso de sumar a Gonzalo Carneiro, el delantero que pidió Troglio",
+  "seccion": "Deportes",
+  "ids": [
+   145,
+   176,
+   182,
+   183,
+   24
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar si ya llegó a Tucumán."
+ },
+ {
+  "titulo_trabajo": "Pedro Troglio asume en Atlético Tucumán con el desafío de evitar el descenso",
+  "seccion": "Deportes",
+  "ids": [
+   152
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Se puede combinar con la nota de Carneiro."
+ },
+ {
+  "titulo_trabajo": "Darío Sand se despidió de San Martín entre lágrimas",
+  "seccion": "Deportes",
+  "ids": [
+   25,
+   172
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "River goleó a Belgrano y se quedó con el Trofeo de Campeones",
+  "seccion": "Deportes",
+  "ids": [
+   126,
+   138,
+   141,
+   142,
+   144,
+   147,
+   164,
+   165,
+   166,
+   214,
+   215,
+   219,
+   221,
+   134
+  ],
+  "cercania": 5,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": true,
+  "en_tendencia": true,
+  "nota": "La portada tiene la previa: reemplazarla con el resultado, la tabla histórica de títulos y las finales con Boca."
+ },
+ {
+  "titulo_trabajo": "Deportivo Madryn ascendió a Primera con el tucumano Lucas Diarte de titular",
+  "seccion": "Deportes",
+  "ids": [
+   146,
+   153,
+   26
+  ],
+  "cercania": 6,
+  "impacto": 2,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Usar el ángulo local de Diarte."
+ },
+ {
+  "titulo_trabajo": "Liga Profesional 2027: los 30 equipos, el formato y el sorteo del martes",
+  "seccion": "Deportes",
+  "ids": [
+   22,
+   157,
+   161,
+   162,
+   163,
+   168,
+   171,
+   20
+  ],
+  "cercania": 6,
+  "impacto": 2,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Enfocar en cómo queda Atlético en el fixture."
+ },
+ {
+  "titulo_trabajo": "Clima en Tucumán: domingo caluroso y húmedo, con tormentas débiles por la tarde",
+  "seccion": "Clima",
+  "ids": [
+   17,
+   31,
+   64,
+   71,
+   104,
+   113,
+   114,
+   115,
+   121,
+   132,
+   198,
+   45
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Por ahora no hay alerta del SMN para Tucumán; chequearlo antes de publicar."
+ },
+ {
+  "titulo_trabajo": "Se viene el calor antes de Nochebuena, con máximas de hasta 36 grados",
+  "seccion": "Clima",
+  "ids": [
+   41
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "Se puede combinar con el pronóstico del domingo."
+ },
+ {
+  "titulo_trabajo": "La tormenta del sábado en Tucumán: cesó la alerta y un árbol aplastó un auto",
+  "seccion": "Clima",
+  "ids": [
+   259,
+   265,
+   227,
+   248,
+   125,
+   249,
+   178
+  ],
+  "cercania": 10,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": true,
+  "nota": "La alerta ya cesó. Pedir el balance de daños al Comité de Emergencia."
+ },
+ {
+  "titulo_trabajo": "Seis allanamientos en Taco Ralo y Monteagudo por el robo millonario de gasoil a Refinor",
+  "seccion": "Policiales",
+  "ids": [
+   40,
+   46,
+   52,
+   180
+  ],
+  "cercania": 9,
+  "impacto": 4,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Fueron 20.000 litros, valuados en más de $53 millones. Chequear si hay detenidos."
+ },
+ {
+  "titulo_trabajo": "Picadas ilegales en la ruta 307: un motociclista atropelló a un policía al intentar escapar",
+  "seccion": "Policiales",
+  "ids": [
+   39,
+   60,
+   63,
+   128,
+   192
+  ],
+  "cercania": 9,
+  "impacto": 6,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear el estado del policía y si hubo detenidos; incluir los videos de los vecinos."
+ },
+ {
+  "titulo_trabajo": "Murió el joven baleado por el presidente del club Villa Amalia en San Cayetano",
+  "seccion": "Policiales",
+  "ids": [
+   57,
+   68
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear el cambio de calificación de la causa."
+ },
+ {
+  "titulo_trabajo": "El líder de la banda narco Los Menores fue enviado al régimen de alto riesgo",
+  "seccion": "Policiales",
+  "ids": [
+   11
+  ],
+  "cercania": 9,
+  "impacto": 4,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar el vínculo de la banda con Tucumán."
+ },
+ {
+  "titulo_trabajo": "Cómo atenderán los comercios de Tucumán en Navidad y Año Nuevo",
+  "seccion": "Sociedad",
+  "ids": [
+   30,
+   58,
+   122,
+   130,
+   225,
+   266,
+   69
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Armar una nota de servicio con horarios día por día."
+ },
+ {
+  "titulo_trabajo": "El Gobierno evalúa dar asueto administrativo el 23 y el 30 de diciembre",
+  "seccion": "Política",
+  "ids": [
+   123,
+   187,
+   222
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": true,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Actualizar solo si sale el decreto."
+ },
+ {
+  "titulo_trabajo": "Aguinaldo de diciembre: cuándo cobran los estatales tucumanos",
+  "seccion": "Economía",
+  "ids": [
+   56,
+   188
+  ],
+  "cercania": 10,
+  "impacto": 9,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar el cronograma con Economía."
+ },
+ {
+  "titulo_trabajo": "Los municipales de la capital cobraron la ayuda de $200.000",
+  "seccion": "Municipios",
+  "ids": [
+   229
+  ],
+  "cercania": 10,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Se puede combinar con la nota del aguinaldo."
+ },
+ {
+  "titulo_trabajo": "Trabajadores del limón reclaman el pago del plan interzafra",
+  "seccion": "Economía",
+  "ids": [
+   241,
+   242
+  ],
+  "cercania": 9,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Consultar a Trabajo de la Nación y a UATRE."
+ },
+ {
+  "titulo_trabajo": "YPF fabricará zapatillas Flecha en la planta de Topper en Aguilares",
+  "seccion": "Economía",
+  "ids": [
+   252,
+   257
+  ],
+  "cercania": 9,
+  "impacto": 6,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear si suma empleo en la planta."
+ },
+ {
+  "titulo_trabajo": "Molinuevo cruzó a Chahla por el estado de las calles y las demoras en obras de la capital",
+  "seccion": "Municipios",
+  "ids": [
+   139,
+   203,
+   207,
+   185
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Pedir respuesta a la Municipalidad. Sumar las demoras en la Plaza Urquiza."
+ },
+ {
+  "titulo_trabajo": "Lizondo Ruiz fue reelegido al frente del Tribunal de Faltas en medio de una disputa interna",
+  "seccion": "Municipios",
+  "ids": [
+   65,
+   102
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Presupuesto Participativo 2027: uno de cada 120 vecinos votó obras para su barrio",
+  "seccion": "Municipios",
+  "ids": [
+   97,
+   101,
+   271
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Conseguir la lista de obras ganadoras."
+ },
+ {
+  "titulo_trabajo": "Una inversión de $770.000 millones renovó el centro tucumano",
+  "seccion": "Municipios",
+  "ids": [
+   70
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear el origen de los fondos."
+ },
+ {
+  "titulo_trabajo": "Acevedo y Chahla compartieron un brindis de fin de año con dirigentes de la capital",
+  "seccion": "Política",
+  "ids": [
+   160,
+   173,
+   196,
+   224
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Agenda navideña municipal: feria, talleres y visita nocturna al Cementerio del Oeste",
+  "seccion": "Municipios",
+  "ids": [
+   85,
+   87,
+   88,
+   261,
+   119,
+   245
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Útil como agenda única."
+ },
+ {
+  "titulo_trabajo": "Controles policiales en la capital: retuvieron 15 vehículos",
+  "seccion": "Policiales",
+  "ids": [
+   89,
+   193
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Murió un motociclista tras chocar con un camión en la ruta 323, en Famaillá",
+  "seccion": "Policiales",
+  "ids": [
+   243,
+   263
+  ],
+  "cercania": 9,
+  "impacto": 5,
+  "linea": 9,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar la identidad de la víctima."
+ },
+ {
+  "titulo_trabajo": "Se incendió una camioneta en Tafí del Valle y dos monterizos sufrieron quemaduras",
+  "seccion": "Policiales",
+  "ids": [
+   212
+  ],
+  "cercania": 9,
+  "impacto": 4,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Un joven de 18 años, detenido por arrancarle el cuero cabelludo a su novia con un cuchillo",
+  "seccion": "Policiales",
+  "ids": [
+   201
+  ],
+  "cercania": 8,
+  "impacto": 5,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Verificar si ocurrió en Tucumán."
+ },
+ {
+  "titulo_trabajo": "Detenido por estafa tras comprar una moto con un cheque robado",
+  "seccion": "Policiales",
+  "ids": [
+   186
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Un carrero quedó enredado en las riendas y fue arrastrado por una calle de Bella Vista",
+  "seccion": "Policiales",
+  "ids": [
+   55
+  ],
+  "cercania": 9,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Preocupación por una boa cerca de la Escuela 119",
+  "seccion": "Sociedad",
+  "ids": [
+   35
+  ],
+  "cercania": 9,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Consultar a Flora y Fauna."
+ },
+ {
+  "titulo_trabajo": "El juez Ramos rechazó el traspaso de la causa contra Voytenco y la devolvió a Tucumán",
+  "seccion": "Política",
+  "ids": [
+   13
+  ],
+  "cercania": 8,
+  "impacto": 3,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Caso Vélez y causa Cisneros: nuevo revés en la Corte para la denunciante y Lijo niega acceso al expediente",
+  "seccion": "Política",
+  "ids": [
+   155,
+   158,
+   42
+  ],
+  "cercania": 8,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Son dos hechos distintos con eje en Cisneros; evaluar publicarlos por separado."
+ },
+ {
+  "titulo_trabajo": "César González fue reelecto al frente de la UTA Tucumán",
+  "seccion": "Economía",
+  "ids": [
+   1
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Elecciones en Camioneros Tucumán: César Torres se proclamó ganador y la disputa llegó a la Justicia",
+  "seccion": "Economía",
+  "ids": [
+   80
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Paro de la CGT: qué servicios se verán afectados",
+  "seccion": "Economía",
+  "ids": [
+   75
+  ],
+  "cercania": 6,
+  "impacto": 8,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar la fecha del paro y el alcance en Tucumán: colectivos, bancos y escuelas."
+ },
+ {
+  "titulo_trabajo": "Fiestas: un asado de cerdo cuesta casi la mitad que uno vacuno",
+  "seccion": "Economía",
+  "ids": [
+   32
+  ],
+  "cercania": 5,
+  "impacto": 7,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Relevar precios en carnicerías tucumanas."
+ },
+ {
+  "titulo_trabajo": "Consumo navideño: fin de semana de compras y filas en los cajeros del microcentro",
+  "seccion": "Economía",
+  "ids": [
+   96
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Se puede combinar con la nota de horarios comerciales."
+ },
+ {
+  "titulo_trabajo": "Los desafíos que dejó la zafra 2026 para la agroindustria tucumana",
+  "seccion": "Economía",
+  "ids": [
+   256
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Autovía del NOA intensifica el mantenimiento de la ruta 9 entre Tucumán y Salta",
+  "seccion": "Sociedad",
+  "ids": [
+   148
+  ],
+  "cercania": 8,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear si hay cortes o desvíos."
+ },
+ {
+  "titulo_trabajo": "A 25 años del estallido de 2001: cómo se vivieron en Tucumán los saqueos y los bonos",
+  "seccion": "Sociedad",
+  "ids": [
+   44,
+   194,
+   220,
+   238
+  ],
+  "cercania": 8,
+  "impacto": 2,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Encuesta y Mahiques: anticipan que Milei ganaría la reelección en primera vuelta",
+  "seccion": "Política",
+  "ids": [
+   18,
+   36
+  ],
+  "cercania": 3,
+  "impacto": 2,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Karina Milei reúne a la mesa política y a los legisladores de LLA antes de la sesión en Diputados",
+  "seccion": "Política",
+  "ids": [
+   21,
+   202,
+   84
+  ],
+  "cercania": 3,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear si LLA resigna candidatura en Tucumán."
+ },
+ {
+  "titulo_trabajo": "El Senado dio media sanción a la reforma de la ley de salud mental",
+  "seccion": "Salud",
+  "ids": [
+   38
+  ],
+  "cercania": 4,
+  "impacto": 4,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear cómo votaron los senadores tucumanos."
+ },
+ {
+  "titulo_trabajo": "Salud pide celebrar las fiestas con responsabilidad",
+  "seccion": "Salud",
+  "ids": [
+   62
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": true,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Castraciones veterinarias gratuitas el 21 y 22 de diciembre",
+  "seccion": "Sociedad",
+  "ids": [
+   253
+  ],
+  "cercania": 10,
+  "impacto": 5,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Momento dramático en una conocida panadería tucumana",
+  "seccion": "Sociedad",
+  "ids": [
+   33
+  ],
+  "cercania": 10,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Averiguar qué pasó: el título no lo explica."
+ },
+ {
+  "titulo_trabajo": "Jorge Newbery ganó por penales y es finalista de la Liga Tucumana",
+  "seccion": "Deportes",
+  "ids": [
+   127
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Combinar con la semifinal de Unión Simoca contra Concepción FC."
+ },
+ {
+  "titulo_trabajo": "Unión Simoca busca la final ante Concepción FC",
+  "seccion": "Deportes",
+  "ids": [
+   206
+  ],
+  "cercania": 9,
+  "impacto": 2,
+  "linea": 8,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "El hipódromo tucumano cerró el año con el triunfo de Endor Rye en el Pellegrini",
+  "seccion": "Deportes",
+  "ids": [
+   129,
+   131
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 7,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Juveniles tucumanos buscan hacer historia en Peñarol",
+  "seccion": "Deportes",
+  "ids": [
+   5,
+   6
+  ],
+  "cercania": 7,
+  "impacto": 1,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Aclarar de qué Peñarol se trata."
+ },
+ {
+  "titulo_trabajo": "El atleta monterizo Alejo Orellana Casmuz ganó la Night Run Natal Luz en Brasil",
+  "seccion": "Deportes",
+  "ids": [
+   175
+  ],
+  "cercania": 9,
+  "impacto": 1,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Recuerdos de Luis Landriscina y su última visita a Tafí del Valle",
+  "seccion": "Espectáculos",
+  "ids": [
+   95,
+   230
+  ],
+  "cercania": 8,
+  "impacto": 2,
+  "linea": 5,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Confirmar el motivo de la cobertura: ¿falleció?"
+ },
+ {
+  "titulo_trabajo": "Nocturno vuelve a Tucumán después de 25 años",
+  "seccion": "Espectáculos",
+  "ids": [
+   199
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 5,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Gladys la Bomba Tucumana celebró 40 años junto a Mirtha Legrand",
+  "seccion": "Espectáculos",
+  "ids": [
+   0
+  ],
+  "cercania": 6,
+  "impacto": 1,
+  "linea": 4,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Pancho 18 llega al Mercado del Norte",
+  "seccion": "Sociedad",
+  "ids": [
+   86
+  ],
+  "cercania": 10,
+  "impacto": 2,
+  "linea": 5,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "El Tucumán que ya no existe: bares y boliches de los 80 y 90",
+  "seccion": "Sociedad",
+  "ids": [
+   49,
+   218
+  ],
+  "cercania": 10,
+  "impacto": 1,
+  "linea": 5,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": ""
+ },
+ {
+  "titulo_trabajo": "Catamarca lidera el ranking económico del NOA",
+  "seccion": "Economía",
+  "ids": [
+   159
+  ],
+  "cercania": 6,
+  "impacto": 3,
+  "linea": 6,
+  "gacetilla_sin_dato": false,
+  "alerta_vigente": false,
+  "ya_publicada": false,
+  "dato_nuevo": false,
+  "en_tendencia": false,
+  "nota": "Chequear en qué puesto quedó Tucumán."
+ }
+]

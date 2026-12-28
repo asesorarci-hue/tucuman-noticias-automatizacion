@@ -76,3 +76,13 @@ def test_pedidos_planilla_google():
     assert "," not in formula and "." not in formula  # sirve en planillas en español
     validacion = next(r for r in reqs if "setDataValidation" in r)["setDataValidation"]
     assert validacion["range"]["startColumnIndex"] == pg.COL_EDITOR
+
+
+def test_alerta_solo_en_fuente_c_queda_en_espera():
+    notas = [{"id": 1, "titulo": "Cortes de tránsito", "medio": "Tucumán Despierta", "medio_url": "",
+              "link": "https://x", "publicada": "2026-12-16T10:00:00+00:00", "busquedas": []}]
+    tema = {"titulo_trabajo": "Cortes de tránsito", "seccion": "Sociedad", "ids": [1], "cercania": 10,
+            "impacto": 7, "linea": 7, "gacetilla_sin_dato": False, "alerta_vigente": True,
+            "ya_publicada": False, "dato_nuevo": False, "en_tendencia": False, "nota": ""}
+    [f] = puntuar.armar_ranking([tema], notas, datetime(2026, 12, 16, 12, tzinfo=timezone.utc))
+    assert f["decision"].startswith("En espera")
